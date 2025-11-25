@@ -1,0 +1,5 @@
+aurora_arn        = "arn:aws:rds:us-west-2:906056258627:cluster:my-aurora-serverless"
+aurora_secret_arn = "arn:aws:secretsmanager:us-west-2:906056258627:secret:my-aurora-serverless-credentials-do9IpR"
+s3_bucket_arn     = "arn:aws:s3:::bedrock-kb-906056258627"
+
+
